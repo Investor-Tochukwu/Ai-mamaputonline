@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MamaPutOnline — Authentic Nigerian Cuisine Delivered</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+     <base target="_blank">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+    <!-- ============================================
+         HEADER
+         ============================================ -->
+    <header class="header" id="header">
+        <div class="header-left">
+            <a href="#" class="logo">
+                <div class="logo-icon">🍲</div>
+                <div class="logo-text">MamaPut<span>Online</span></div>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#products">Products</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#customer-service">Customer Service</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="header-right">
+            <div class="search-box">
+                <input type="text" placeholder="Search for meals...">
+                <button>🔍</button>
+            </div>
+            <button class="cart-btn" id="cartBtn">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section class="hero">
+        <div class="hero-image-wrap">
+            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&q=80" alt="Delicious Nigerian Jollof Rice with grilled chicken and plantains" class="hero-image">
+            <div class="floating-tag tag-1">⭐ 4.9 Rating</div>
+            <div class="floating-tag tag-2">🚚 Fast Delivery</div>
+            <div class="floating-tag tag-3">🔥 Fresh Daily</div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge"> Authentic Nigerian Cuisine</div>
+            <h1 class="hero-title">
+                Taste the <span class="highlight">Soul</span> of Nigeria in Every Bite
+            </h1>
+            <p class="hero-desc">
+                From the rich, velvety Egusi soup to the smoky perfection of Jollof Rice — we bring the heart of Nigerian kitchens straight to your doorstep. Fresh, flavorful, and made with love.
+            </p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-value">15K+</span>
+                    <span class="hero-stat-label">Happy Customers</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value">50+</span>
+                    <span class="hero-stat-label">Dishes Available</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value">30min</span>
+                    <span class="hero-stat-label">Fast Delivery</span>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#products" class="btn btn-primary">🛒 Order Now</a>
+                <a href="#menu" class="btn btn-secondary">📋 View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MAIN SECTION
+         ============================================ -->
+    <main class="main-section" id="products">
+
+        <!-- Sidebar -->
+        <div class="side-panel">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <div class="sidebar-header-title">🍽️ Categories</div>
+                    <div class="sidebar-header-subtitle">Browse by meal type</div>
+                </div>
+                <ul class="sidebar-list">
+                    <li><a href="#soups" class="active"><span class="icon">🥣</span> Nigerian Soups <span class="count">8</span></a></li>
+                    <li><a href="#rice"><span class="icon">🍚</span> Rice Dishes <span class="count">4</span></a></li>
+                    <li><a href="#swallows"><span class="icon">🍞</span> Swallows <span class="count">8</span></a></li>
+                    <li><a href="#proteins"><span class="icon">🍗</span> Proteins <span class="count">8</span></a></li>
+                    <li><a href="#sides"><span class="icon">🥡</span> Sides & Snacks <span class="count">8</span></a></li>
+                    <li><a href="#specials"><span class="icon">🔥</span> Chef Specials <span class="count">6</span></a></li>
+                    <li><a href="#combo"><span class="icon">🍱</span> Combo Meals <span class="count">5</span></a></li>
+                    <li><a href="#drinks"><span class="icon">🥤</span> Drinks <span class="count">4</span></a></li>
+                </ul>
+                <div class="sidebar-divider"></div>
+                <div class="sidebar-footer">
+                    <div class="sidebar-footer-text">
+                        Need help choosing?<br>
+                        <strong>📞 Call: 0800-MAMAPUT</strong>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+          <!-- Updated all the images to match with the foods available on the products cards -->
+
+        <!-- Products Area -->
+        <div class="products-area">
+
+            <!-- Row 1: Nigerian Soups -->
+            <div class="product-section" id="soups">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="line"></span> Nigerian Soups</h2>
+                    <a href="#" class="view-all">View All →</a>
+                </div>
+                <div class="products-row">
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Bestseller</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Egusi soup.WEBP" alt="Egusi Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Egusi Soup</div>
+                            <div class="product-desc">Rich melon seed soup with assorted meat and leafy vegetables</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.9 (234)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>4,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Egusi Soup" data-price="4500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Hot</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Ewedu soup.JPG" alt="Ewedu Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Ewedu Soup</div>
+                            <div class="product-desc">Traditional jute leaf soup with iru and potash</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Litre</span>
+                                <span class="product-rating">⭐ 4.7 (189)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>2,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Ewedu Soup" data-price="2000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">Special</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Oha soup.JPG" alt="Ora Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Ora (Oha) Soup</div>
+                            <div class="product-desc">Delicious ora leaves with cocoyam and assorted meats</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.8 (156)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>5,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Ora Soup" data-price="5000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Edikaikong.JPG" alt="Edikaikong Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Edikaikong Soup</div>
+                            <div class="product-desc">Nutrient-rich waterleaf and pumpkin leaf soup</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.8 (142)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>5,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Edikaikong Soup" data-price="5500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Popular</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Draw soup.JPG" alt="Ogbono Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Ogbono Soup</div>
+                            <div class="product-desc">Thick, drawy wild mango seed soup with rich flavor</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.9 (267)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>4,800</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Ogbono Soup" data-price="4800">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Okro  soup.JPG" alt="Okro Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Okro Soup</div>
+                            <div class="product-desc">Fresh okra soup with seafood and palm oil</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.6 (198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Okro Soup" data-price="3500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Hot</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Okazi soup.JPG" alt="Okazi Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Okazi Soup</div>
+                            <div class="product-desc">Traditional afang leaf soup with rich spices</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.7 (134)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>5,200</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Okazi Soup" data-price="5200">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">New</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/banga soup.jpg" alt="Banga Soup" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Banga Soup</div>
+                            <div class="product-desc">Palm nut extract soup with fresh fish and spices</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.8 (112)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>4,200</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Banga Soup" data-price="4200">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Rice Dishes -->
+            <div class="product-section" id="rice">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="line"></span> Rice Dishes</h2>
+                    <a href="#" class="view-all">View All →</a>
+                </div>
+                <div class="products-row">
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Popular</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/jollof Rice.JPG" alt="Jollof Rice" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Party Jollof Rice</div>
+                            <div class="product-desc">Smoky party-style jollof with rich tomato base</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">2 Litres</span>
+                                <span class="product-rating">⭐ 4.9 (312)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Party Jollof Rice" data-price="3500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Fried Rice.JPG" alt="Fried Rice" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Nigerian Fried Rice</div>
+                            <div class="product-desc">Colorful mixed vegetable fried rice with chicken</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">2 Litres</span>
+                                <span class="product-rating">⭐ 4.7 (198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Nigerian Fried Rice" data-price="3500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Hot</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/coconut Rice.jpg" alt="Coconut Rice" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Coconut Rice</div>
+                            <div class="product-desc">Fragrant coconut milk rice with shrimp and spices</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">2 Litres</span>
+                                <span class="product-rating">⭐ 4.6 (145)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,800</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Coconut Rice" data-price="3800">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">Chef Pick</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Rice and stew.JPG" alt="White Rice & Stew" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">White Rice & Stew</div>
+                            <div class="product-desc">Steamed rice with rich tomato stew and chicken</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">2 Litres</span>
+                                <span class="product-rating">⭐ 4.8 (176)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="White Rice & Stew" data-price="3000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 3: Swallows & Staples -->
+            <div class="product-section" id="swallows">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="line"></span> Swallows & Staples</h2>
+                    <a href="#" class="view-all">View All →</a>
+                </div>
+                <div class="products-row">
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/pounded yam.jpg" alt="Pounded Yam" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Pounded Yam</div>
+                            <div class="product-desc">Smooth, fluffy pounded yam served hot</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Wrap</span>
+                                <span class="product-rating">⭐ 4.9 (289)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>800</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Pounded Yam" data-price="800">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Popular</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Garri.jpg" alt="Garri (Eba)" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Garri (Eba)</div>
+                            <div class="product-desc">Classic cassava flakes made into smooth swallow</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Wrap</span>
+                                <span class="product-rating">⭐ 4.7 (234)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Garri (Eba)" data-price="500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Amala.jpg" alt="Amala" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Amala</div>
+                            <div class="product-desc">Dark yam flour swallow, soft and delicious</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Wrap</span>
+                                <span class="product-rating">⭐ 4.8 (198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>600</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Amala" data-price="600">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">New</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/semo.jpg" alt="Semo" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Semovita</div>
+                            <div class="product-desc">Fine semolina swallow, smooth and easy to eat</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Wrap</span>
+                                <span class="product-rating">⭐ 4.5 (167)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>600</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Semovita" data-price="600">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Porridge Yam.JPG" alt="Porridge Yam" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Yam Porridge</div>
+                            <div class="product-desc">Yam cubes cooked in rich palm oil with vegetables</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.7 (156)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>2,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Yam Porridge" data-price="2500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Hot</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Porridge Beans.WEBP" alt="Beans Porridge" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Beans Porridge</div>
+                            <div class="product-desc">Slow-cooked beans with palm oil and plantain</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1.5 Litres</span>
+                                <span class="product-rating">⭐ 4.6 (198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>2,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Beans Porridge" data-price="2000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Towoo.jpg" alt="Tuwo Shinkafa" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Tuwo Shinkafa</div>
+                            <div class="product-desc">Soft rice meal swallow, Northern Nigerian style</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Wrap</span>
+                                <span class="product-rating">⭐ 4.7 (134)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>700</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Tuwo Shinkafa" data-price="700">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Popular</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/fufu.jpg" alt="Fufu" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Fufu</div>
+                            <div class="product-desc">Fermented cassava dough, soft and stretchy</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Wrap</span>
+                                <span class="product-rating">⭐ 4.8 (178)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>600</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Fufu" data-price="600">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 4: Proteins -->
+            <div class="product-section" id="proteins">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="line"></span> Proteins</h2>
+                    <a href="#" class="view-all">View All →</a>
+                </div>
+                <div class="products-row">
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Crispy</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Fried chicken.JPG" alt="Fried Chicken" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Crispy Fried Chicken</div>
+                            <div class="product-desc">Golden crispy chicken with secret spice blend</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">4 Pieces</span>
+                                <span class="product-rating">⭐ 4.9 (345)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Crispy Fried Chicken" data-price="3000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Spicy</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/grilled fish.jpg" alt="Grilled Fish" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Grilled Catfish</div>
+                            <div class="product-desc">Whole catfish grilled with pepper sauce</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Whole</span>
+                                <span class="product-rating">⭐ 4.8 (267)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>4,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Grilled Catfish" data-price="4500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/goat meat.jpg" alt="Goat Meat" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Peppered Goat Meat</div>
+                            <div class="product-desc">Tender goat meat in spicy pepper sauce</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">10 Pieces</span>
+                                <span class="product-rating">⭐ 4.7 (189)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Peppered Goat Meat" data-price="3500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">Chef Pick</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/turkey.jpg" alt="Turkey" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Peppered Turkey</div>
+                            <div class="product-desc">Smoky turkey wings in rich spicy sauce</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">4 Pieces</span>
+                                <span class="product-rating">⭐ 4.8 (156)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>3,800</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Peppered Turkey" data-price="3800">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/kpomo.JPG" alt="Kpomo" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Spicy Kpomo</div>
+                            <div class="product-desc">Tender cow skin in spicy pepper sauce</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">10 Pieces</span>
+                                <span class="product-rating">⭐ 4.5 (198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>1,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Spicy Kpomo" data-price="1500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Popular</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/fried beef.jpg" alt="Beef" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Fried Beef</div>
+                            <div class="product-desc">Well-seasoned beef chunks, deep fried</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">10 Pieces</span>
+                                <span class="product-rating">⭐ 4.7 (234)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>2,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Fried Beef" data-price="2500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Hot</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/snail.jpg" alt="Snail" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Peppered Snail</div>
+                            <div class="product-desc">Large snails in rich spicy sauce</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">6 Pieces</span>
+                                <span class="product-rating">⭐ 4.9 (178)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>5,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Peppered Snail" data-price="5000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">New</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/stockfish.jpg" alt="Stockfish" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Stockfish & Okro</div>
+                            <div class="product-desc">Dried cod fish cooked in okra soup</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Portion</span>
+                                <span class="product-rating">⭐ 4.6 (145)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>4,200</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Stockfish & Okra" data-price="4200">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 5: Sides & Snacks -->
+            <div class="product-section" id="sides">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="line"></span> Sides & Snacks</h2>
+                    <a href="#" class="view-all">View All →</a>
+                </div>
+                <div class="products-row">
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge">Sweet</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Fried Plantain.WEBP" alt="Fried Plantains" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Sweet Fried Plantains</div>
+                            <div class="product-desc">Ripe plantains fried to golden perfection</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">10 Pieces</span>
+                                <span class="product-rating">⭐ 4.8 (312)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>1,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Sweet Fried Plantains" data-price="1500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Spicy</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Nkwobi.JPG" alt="Nkwobi" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Spicy Nkwobi</div>
+                            <div class="product-desc">Spicy cow foot delicacy with utazi leaves</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Portion</span>
+                                <span class="product-rating">⭐ 4.7 (198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>4,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Spicy Nkwobi" data-price="4000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/Abacha.JPG" alt="Abacha" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">African Salad (Abacha)</div>
+                            <div class="product-desc">Cassava flakes with utazi and palm oil</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Plate</span>
+                                <span class="product-rating">⭐ 4.6 (167)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>2,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="African Salad (Abacha)" data-price="2500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">Popular</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/moi moi.jpg" alt="Moi Moi" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Moi Moi</div>
+                            <div class="product-desc">Steamed bean pudding with eggs and fish</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">4 Wraps</span>
+                                <span class="product-rating">⭐ 4.8 (245)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>1,200</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Moi Moi" data-price="1200">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/puff puff.jpg" alt="Puff Puff" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Puff Puff</div>
+                            <div class="product-desc">Sweet fried dough balls, soft and fluffy</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">10 Pieces</span>
+                                <span class="product-rating">⭐ 4.7 (289)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>800</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Puff Puff" data-price="800">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge hot">Hot</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/suya.jpg" alt="Suya" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Beef Suya</div>
+                            <div class="product-desc">Spicy grilled beef skewers with peanut spice</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">5 Skewers</span>
+                                <span class="product-rating">⭐ 4.9 (378)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>2,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Beef Suya" data-price="2000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <span class="product-badge special">New</span>
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/akara.jpg" alt="Akara" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Akara</div>
+                            <div class="product-desc">Crispy bean fritters, perfect for breakfast</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">10 Pieces</span>
+                                <span class="product-rating">⭐ 4.6 (198)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>1,000</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Akara" data-price="1000">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-wrap">
+                            <button class="product-wishlist">♡</button>
+                            <img src="./images/chin chin.jpg" alt="Chin Chin" class="product-image">
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Chin Chin</div>
+                            <div class="product-desc">Crunchy fried pastry snack, sweet and addictive</div>
+                            <div class="product-meta">
+                                <span class="product-quantity">1 Pack</span>
+                                <span class="product-rating">⭐ 4.7 (234)</span>
+                            </div>
+                            <div class="product-footer">
+                                <div class="product-price">
+                                    <span class="current"><span class="currency">₦</span>1,500</span>
+                                </div>
+                                <button class="add-cart-btn" data-name="Chin Chin" data-price="1500">🛒 Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer" id="contact">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <div class="logo-text">MamaPut<span>Online</span></div>
+                <p>Bringing the authentic taste of Nigeria to your doorstep. Every meal is prepared with traditional recipes, fresh ingredients, and a whole lot of love. From our kitchen to your table — taste the difference today!</p>
+
+                <div class="footer-newsletter">
+                    <label>📧 Subscribe to Our Newsletter</label>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+                <!-- Added font awesome to put appopriate icons -->
+
+                <div class="social-links">
+                    <a href="#" title="Facebook"> <i class="fa-brands fa-facebook"></i> </a>
+                    <a href="#" title="Instagram"> <i class="fa-brands fa-instagram"></i> </a>
+                    <a href="#" title="Twitter/X"> <i class="fa-brands fa-twitter"></i> </a>
+                    <a href="#" title="WhatsApp"> <i class="fa-brands fa-whatsapp"></i> </a>
+                    <a href="#" title="YouTube"> <i class="fa-brands fa-youtube"></i> </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#">🏠 Home</a></li>
+                    <li><a href="#products">🍽️ Our Menu</a></li>
+                    <li><a href="#services">🚚 Delivery Info</a></li>
+                    <li><a href="#">⭐ Customer Reviews</a></li>
+                    <li><a href="#">🎁 Gift Cards</a></li>
+                    <li><a href="#">🏷️ Special Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#customer-service">🎧 Help Center</a></li>
+                    <li><a href="#">📋 FAQs</a></li>
+                    <li><a href="#">🔄 Order Tracking</a></li>
+                    <li><a href="#">💬 Live Chat</a></li>
+                    <li><a href="#">🔒 Privacy Policy</a></li>
+                    <li><a href="#">📜 Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-contact">
+                <h4 class="footer-title">Contact Us</h4>
+                <p><span class="icon"> <i class="fa-solid fa-location-crosshairs"></i> </span> 79 Park Avenue, G.R.A , Enugu, Nigeria</p>
+                <p><span class="icon">📞</span> +234 800 MAMAPUT (0800 6262 788)</p>
+                <p><span class="icon">✉️</span> mamaputonline@gmail.com</p>
+                <p><span class="icon">🕐</span> Mon - Sat: 8:00 AM - 11:00 PM</p>
+                <p><span class="icon">🕐</span> Sunday: 10:00 AM - 11:00 PM</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 MamaPutOnline. All rights reserved. Made with ❤️ in Nigeria 🇳🇬</span>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Cookies</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
